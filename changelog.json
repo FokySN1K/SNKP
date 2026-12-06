@@ -2,6 +2,23 @@
   "schemaVersion": 2,
   "versions": [
     {
+      "version": "1.0.70",
+      "tag": "v1.0.70",
+      "date": "2026-12-06",
+      "prerelease": false,
+      "groups": [
+        {
+          "type": "fix",
+          "entries": [
+            {
+              "id": "501fd4a",
+              "text": "Point the update check at the SerenitasNoctis fork"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "version": "1.0.69",
       "tag": "v1.0.69",
       "date": "2026-11-21",

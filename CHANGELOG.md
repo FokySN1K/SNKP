@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.70 (2026-12-06)
+
+**Bug Fixes**
+
+- Point the update check at the SerenitasNoctis fork (501fd4a)
+
 ## v1.0.69 (2026-11-21)
 
 **Features**
